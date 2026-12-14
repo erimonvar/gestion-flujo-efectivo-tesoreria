@@ -62,6 +62,4 @@ Proyecto de desarrollo de software aplicado a procesos administrativos y financi
 
 **Área:** Ingeniería de Sistemas / Automatización de procesos.
 
-## Aviso de privacidad
 
-Este repositorio debe contener únicamente código, documentación y datos de demostración autorizados. No se incluyen credenciales, información bancaria ni registros financieros confidenciales.
